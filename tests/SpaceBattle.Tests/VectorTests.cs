@@ -1,5 +1,5 @@
 using SpaceBattle;
-
+using Xunit;
 namespace SpaceBattle.Tests;
 
 public sealed class VectorTests
